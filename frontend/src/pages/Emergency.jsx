@@ -10,7 +10,7 @@ import {
   Calendar,
   FileText,
   MessageCircle,
-  Hospital,
+  Building2,
   X
 } from 'lucide-react';
 import api from '../utils/api';
